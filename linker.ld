@@ -1,3 +1,7 @@
+/* Author: LizTheLynx (lizthelynx@proton.me)
+   Date: December 6, 2026
+   License: MIT */
+
 ENTRY(_start)
 
 SECTIONS {

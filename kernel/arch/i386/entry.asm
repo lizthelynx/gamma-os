@@ -1,3 +1,7 @@
+; Author: LizTheLynx (lizthelynx@proton.me)
+; Date: December 6, 2026
+; License: MIT
+
 MAGIC_NUMBER equ 0x1BADB002
 FLAGS        equ 0x00000003 ; Ask for aligned modules on page boundaries and memory map
 CHECKSUM     equ -(MAGIC_NUMBER + FLAGS)

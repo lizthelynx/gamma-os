@@ -1,3 +1,7 @@
+# Author: LizTheLynx (lizthelynx@proton.me)
+# Date: December 6, 2026
+# License: MIT
+
 ARCH:=i386
 
 CC:=/mnt/mint/home/chloe/opt/cross/toolchains/i686-elf-16.1.0-Linux-x86_64/bin/i686-elf-gcc
