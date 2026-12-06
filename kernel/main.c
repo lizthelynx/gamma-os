@@ -4,5 +4,7 @@
 #include <io.h>
 
 void kmain() {
+    io_initialize();
+
     puts("Welcome to gammaOS!");
 }

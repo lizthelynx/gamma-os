@@ -3,6 +3,7 @@
 
 #include <arch/i386/tty.h>
 
+void io_initialize(void);
 void putchar(char);
 void puts(const char *);
 
