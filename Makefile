@@ -4,8 +4,8 @@ CC:=/mnt/mint/home/chloe/opt/cross/toolchains/i686-elf-16.1.0-Linux-x86_64/bin/i
 QEMU:=qemu-system-i386
 NASM:=nasm
 
-CFLAGS:=-Wall -Wextra -g -MMD -MP -ffreestanding
-CPPFLAGS:=-Iinclude
+CFLAGS:=-Wall -Wextra -g -MMD -MP -ffreestanding --save-temps
+CPPFLAGS:=-Ikernel/include
 LDFLAGS:=-nostdlib -T linker.ld
 QEMUFLAGS:=
 NASMFLAGS:=-f elf32 -g
