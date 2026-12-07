@@ -45,9 +45,8 @@ void tty_putchar(char c) {
 }
 
 void tty_puts(const char *s) {
-    do {
-        tty_putchar(*s);
-    } while (s++);
+    while (*s++)
+        tty_putchar(*(s - 1));
 
     tty_update_cursor(tty_x, tty_y);
 }
