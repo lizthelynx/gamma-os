@@ -4,7 +4,8 @@
 
 ARCH:=i386
 
-CC:=/mnt/mint/home/chloe/opt/cross/toolchains/i686-elf-16.1.0-Linux-x86_64/bin/i686-elf-gcc
+CC:=i686-elf-gcc
+GDB:=i686-elf-gdb
 QEMU:=qemu-system-i386
 NASM:=nasm
 
@@ -41,5 +42,9 @@ clean:
 
 qemu: all
 	$(QEMU) $(QEMUFLAGS) -kernel $(KERNEL)
+
+debug-qemu: all
+	$(QEMU) $(QEMUFLAGS) -kernel $(KERNEL) -s -S &
+	$(GDB) $(GDBFLAGS) -ex "target remote localhost:1234" -ex "symbol-file $(KERNEL)"
 
 -include $(DEPS)
